@@ -1,0 +1,3 @@
+Error: Release file for http://security.ubuntu.com/ubuntu/dists/resolute-security/InRelease is not valid yet (invalid for another 21h 0min 40s). Updates for this repository will not be applied.
+Error: Release file for http://eg.archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease is not valid yet (invalid for another 21h 1min 8s). Updates for this repository will not be applied.
+Error: Release file for http://eg.archive.ubuntu.com/ubuntu/dists/resolute-backports/InRelease is not valid yet (invalid for another 21h 2min 24s). Updates for this repository will not 

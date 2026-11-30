@@ -1,0 +1,17 @@
+process creation.c : calls the fork() to clone the running process into a
+ parent and a child fork() returns 0 in the child and the child positive PID
+in the parent), and pronts both PIDs using getpid().
+
+file 1.c and file.c : demonestrates multi-file compilation where file1.c 
+defines hello() and file2.c  declares and calles hello() inside main()
+
+simple_program.c: prints a message using printf(), and ldd simple_program
+ lists the shared dynamic needed at runtime 
+
+job of the linker : combines seperate object files and library code into a
+single excutable binary , resolving function , variable references across
+ files and assigning final memory addresses 
+ 
+job of the loader : copies the excutable from storage into RAM . allocates
+memory segements and loads require dynamic shared libraries into memory and starts execution at main()
+
